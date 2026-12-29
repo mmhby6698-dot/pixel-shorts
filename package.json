@@ -1,0 +1,26 @@
+{
+  "name": "pixel-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wordless pixel-art story Shorts built with Remotion + TypeScript",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "audio": "node scripts/generate-audio.mjs",
+    "typecheck": "tsc --noEmit",
+    "render:ep01": "remotion render src/index.ts Ep01LastCookie out/ep01-the-last-cookie.mp4",
+    "render:ep02": "remotion render src/index.ts Ep02RainyDay out/ep02-rainy-day.mp4",
+    "render:ep03": "remotion render src/index.ts Ep03TheSeed out/ep03-the-seed.mp4",
+    "render:all": "npm run render:ep01 && npm run render:ep02 && npm run render:ep03"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.552"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.3"
+  }
+}
